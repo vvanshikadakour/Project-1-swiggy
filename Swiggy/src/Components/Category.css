@@ -1,0 +1,55 @@
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 15px;   
+  flex-wrap: nowrap;
+  margin-top: 10px;
+}
+
+.mind-container {
+  display: flex;
+  justify-content: space-between;
+  width: 80%;
+}
+
+.arrows button {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: none;
+  opacity: 0.7;
+  margin-left: 20px;
+  cursor: pointer;
+}
+
+/* Items in 1 row with horizontal scroll */
+.items {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+
+  display: flex;       /* use flex instead of grid */
+  gap: 20px;
+
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  background-color: white;
+  background-color: transparent;
+}
+.one-item{
+  background-color: transparent;
+}
+
+.items img {
+  height: 175px;
+  width: 175px;
+  border-radius: 8px;
+}
+
+hr {
+  width: 90%;
+  margin: 40px auto;
+  opacity: 0.5;
+}
